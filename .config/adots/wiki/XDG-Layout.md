@@ -29,7 +29,7 @@ adots-doctor          # audit the home layout (read-only — no mutation)
 adots-doctor --fix    # repair safe drift back to the canonical XDG paths
 ```
 
-Always read the audit before `--fix`, especially on a managed work machine where
-tool configs may be employer-owned. See [Bootstrap](Bootstrap.md) for the
+Always read the audit before `--fix`, especially on a pre-configured machine where
+tool configs may already be host-managed. See [Bootstrap](Bootstrap.md) for the
 restore order and [Architecture](Architecture.md) for why adots — not zdots —
 owns the home layout.

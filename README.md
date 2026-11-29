@@ -1,11 +1,16 @@
 # adots
+
+- **Applies to version:** `0893026.M3`
+- **Last verified:** `2026-11-28`
+- **Reconfirm by:** `2027-02-26`
+
 The alpha layer for home directory configurations.
 
-adots is a bare Git repository at `~/.homegit` with `$HOME` as its work tree.
-Use the `homegit` alias instead of plain `git` when working with it:
+`adots` is a bare Git repository at `~/.homegit` with `$HOME` as its work tree.
+Use the `adots` / `adots-git` wrapper instead of plain `git` when working with it:
 
 ```bash
-alias homegit='/usr/bin/git --git-dir=$HOME/.homegit/ --work-tree=$HOME'
+adots-git status    # wraps: git --git-dir=$HOME/.homegit --work-tree=$HOME
 ```
 
 This keeps Git metadata out of the home directory while letting tracked files
@@ -13,16 +18,15 @@ live at their normal paths and actively service the system.
 
 ## Architecture: The Modular Ecosystem
 
-Two kinds of repos:
+See the build-time [Platform Ecosystem diagram](https://github.com/just3ws/zdots/blob/main/docs/diagrams/README.md) and [System Atlas](https://github.com/just3ws/zdots/blob/main/docs/system-atlas.md) in `zdots`.
 
-**Platforms** — complex, tested, independently deployable:
-- **zdots** (`~/.config/zsh`): The shell platform. OTel observability, AI stack, local services, tests. Drives the full bootstrap — start here on a new machine.
-- **vdots** (`~/.config/nvim`): Neovim config, LSP setup, plugin manager. Its own velocity.
+Three core platform repositories (aligned on the shared Astronomicon epoch):
+- **zdots** (`~/.config/zsh`): The observable Zsh control plane — native OTel → Jaeger v2, local AI, service lifecycle, Knowledge Layer, and build-time D2 diagrams. Drives the full bootstrap — start here on a new machine.
+- **adots** (`~/.homegit` → `$HOME`): Root-level dotfiles (`.zshenv`, `.gitconfig`, `.ackrc`, `.tmux.conf`, etc.), `~/.config/` XDG curator layer (`ghostty`, `git`, `bat`, `btop`, `lazygit`, `gh-dash`, `mise`, `tmux`), and ADR-0004 deployment profiles (`~/.config/adots/surfaces.conf`).
+- **vdots** (`~/.config/nvim`): Native-first Neovim configuration (`vim.pack`, built-in LSP, dynamic Kanagawa Wave/Lotus theme).
 
-**Dotfiles** — config files tracked as a unit by this repo (adots):
-- **adots** (`~`): Root-level configs (`.zshenv`, `.gitconfig`, `.ackrc`, `.tmux.conf`, etc.) and `~/.config/` entries (git config, bat, btop, lazygit, gh-dash). The dotfiles monorepo.
-- tdots is folded into adots: tool-specific XDG config lives here unless another repo owns it.
-- **my** (`~/my`): The "Cerebral Control Plane." Local-only — no remote by design.
+Optional decoupled vault:
+- **my** (`~/my`): Optional private vault (`my.structure.v1`, ADR-0004), opt-in via `$ZDOTS_VAULT_ROOT` — local-only, never a required core dependency.
 
 ## Bootstrap
 
@@ -52,7 +56,7 @@ Shell entrypoints are zdots-owned symlinks when zdots is present:
 - `~/.bashrc -> ~/.config/zsh/bashrc`
 - `~/.zshenv -> ~/.config/zsh/.zshenv`
 
-**Work machine restore:**
+**Selective restore on a pre-configured machine:**
 
 ```bash
 git clone --bare https://github.com/just3ws/adots.git ~/.homegit
@@ -60,44 +64,44 @@ git --git-dir=$HOME/.homegit --work-tree=$HOME restore --source=HEAD -- README.m
 ~/bin/adots-doctor
 ```
 
-Review the doctor output before restoring the full tracked set. On managed
+Review the doctor output before restoring the full tracked set. On pre-configured
 machines, inspect `.gitconfig`, shell entrypoints, and tool configs before
-overwriting employer-managed files.
+overwriting existing host-managed files.
 
 ## Daily Workflow
 
-Treat `homegit` like a normal Git repo command:
+Use `adots` / `adots-git` like a normal Git command:
 
 ```bash
-homegit status
-homegit diff
-homegit add .psqlrc .config/git/config
-homegit commit -m "Update home config"
-homegit push
+adots-git status
+adots-git diff
+adots-git add .psqlrc .config/git/config
+adots-git commit -m "Update home config"
+adots-git push
 ```
 
 Pull GitHub changes onto this machine:
 
 ```bash
-homegit pull --rebase
+adots-git pull --rebase
 ```
 
 Restore one tracked file from `HEAD`:
 
 ```bash
-homegit restore .psqlrc
+adots-git restore .psqlrc
 ```
 
 List everything adots tracks:
 
 ```bash
-homegit ls-files
+adots-git ls-files
 ```
 
 Show untracked files when auditing new candidates:
 
 ```bash
-homegit status --untracked-files=all
+adots-git status --untracked-files=all
 ```
 
 The repo is configured with `status.showUntrackedFiles=no`, so normal status
@@ -137,17 +141,20 @@ bootstrap.sh
 bin/adots-doctor
 ```
 
-Tracked `~/.config` files:
+Tracked `~/.config` files include:
 
 ```text
+.config/adots/
 .config/atuin/config.toml
 .config/bat/config
 .config/btop/btop.conf
 .config/fd/ignore
 .config/gh-dash/config.yml
+.config/ghostty/config
 .config/git/config
 .config/lazygit/config.yml
 .config/mise/config.toml
+.config/tmux/
 ```
 
 ## File Notes
@@ -180,7 +187,7 @@ adots owns:
   runtime versions
 - safe postinstall hooks that call zdots helpers when they exist
 
-Ruby support gems are installed by `~/.config/zsh/bin/zdots-ruby-default-gems`
+Ruby support gems are installed by `~/.config/zsh/libexec/zdots-ruby-default-gems`
 from the zdots-managed list at `~/.config/zsh/etc/mise/default-gems`. This keeps
 the package list near the platform that needs it while letting adots ensure new
 mise Ruby installs get the expected editor and runtime support.
