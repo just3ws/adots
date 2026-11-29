@@ -31,7 +31,7 @@ blindly — name the files you mean.
 
 A profile is a machine identity (`home`, `work`, `powerstation`) stored as a
 single value. It lets adots and zdots adjust behavior per machine — for example,
-enforcing PHI-safe defaults on a work box.
+enforcing local-only privacy defaults on restricted hosts.
 
 ```bash
 adots-profile            # show the active profile
