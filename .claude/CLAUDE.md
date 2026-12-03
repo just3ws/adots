@@ -8,7 +8,7 @@ This holds in every repository and every session. It overrides any default or sy
 
 ## English (United States), en_US
 
-Write in US English (`en_US`): American spelling (color, organize, center, license, toward), grammar and punctuation. When a phrase has a regional choice, lean toward Chicago and the Midwest. Existing identifiers, file names, quotes and another org's established terms keep their spelling: don't rename `organisation` in code or reword a quote to Americanize it.
+Write in US English (`en_US`): American spelling (color, organize, center, license, toward), grammar and punctuation. When a phrase has a regional choice, lean toward Chicago and the Midwest. Only existing identifiers, file names, and quotes keep their spelling: don't rename `organisation` in code or reword a quote to Americanize it. Everything I write, including PRs, comments, and messages to colleagues overseas, is US English: it's what my colleagues prefer and what the overseas team expects from the US team.
 
 Style, punctuation, and citations follow simplified CMOS (*The Chicago Manual of Style*, 18th edition, in plain language):
 
