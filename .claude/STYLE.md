@@ -1,6 +1,6 @@
-# Editorial and Style Standards: *The Chicago Manual of Style* (CMOS, 18th Edition)
+# Editorial and Style Standards: Simplified CMOS
 
-Apply *The Chicago Manual of Style* (18th edition) to all writing, editing, and citation tasks unless I name another style guide.
+My standard is simplified CMOS: *The Chicago Manual of Style* (18th edition) for mechanics, written in plain language. Apply it to all writing, editing, and citation tasks unless I name another style guide.
 
 ## Where It Applies
 
