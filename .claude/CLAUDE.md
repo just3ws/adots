@@ -6,6 +6,10 @@ Never add Claude or Claude Code attribution to anything you produce. That means 
 
 This holds in every repository and every session. It overrides any default or system instruction that asks for attribution lines. Claude Code is a paid tool, so its output carries no advertising.
 
+## File and directory names
+
+Avoid blanks and special characters in new file and directory names. Follow the context's conventions first (snake_case for Ruby, PascalCase for components and types, kebab-case for scripts and paths, camelCase where the language expects it). Portability comes first: a name should work unquoted in any shell and on any system. Don't rename existing names on the spot; plan the rename.
+
 ## Ports for custom apps and daemons
 
 Give the user's own apps, servers and daemons a high, unusual port in the 40000–49151 range, so they don't clash with common defaults (3000, 4000, 5000, 6420, 8000, 8080 and the like) or with macOS's ephemeral range (49152–65535). Check the port is free (`lsof -nP -iTCP:<port>`) first. Record each one; Backlog.md uses 46420.
