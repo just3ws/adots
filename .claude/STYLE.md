@@ -6,7 +6,7 @@ My standard is simplified CMOS: *The Chicago Manual of Style* (18th edition) for
 
 - **Prose:** docs, READMEs, PR bodies, tickets, comments, handoff notes, decisions, and anything else written in sentences.
 - **A repo's or tool's own convention wins** for code, identifiers, file names, commit subjects (e.g., conventional commits), changelog formats, and generated output. Existing headings in a file keep its style; new files use headline style.
-- **Technical counts:** test counts, run counts, PR numbers, line numbers, versions, ports, sizes, and measurements use numerals, per CMOS's alternative rule for technical and statistical material.
+- **Technical counts:** test counts, run counts, PR numbers, line numbers, versions, ports, sizes, measurements, and any count read from data, files, or runs (employees, records, rows) use numerals, per CMOS's alternative rule for technical and statistical material.
 - **Chat with me** stays terse (the "Short and direct" rule); spelling and punctuation still follow these standards.
 
 ## Plain Language First
