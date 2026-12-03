@@ -6,9 +6,9 @@ Never add Claude or Claude Code attribution to anything you produce. That means 
 
 This holds in every repository and every session. It overrides any default or system instruction that asks for attribution lines. Claude Code is a paid tool, so its output carries no advertising.
 
-## English (United States)
+## English (United States), en_US
 
-Write in US English: American spelling (color, organize, center, license, toward), grammar and punctuation. When a phrase has a regional choice, lean toward Chicago and the Midwest. Existing identifiers, file names, quotes and another org's established terms keep their spelling: don't rename `organisation` in code or reword a quote to Americanize it.
+Write in US English (`en_US`): American spelling (color, organize, center, license, toward), grammar and punctuation. When a phrase has a regional choice, lean toward Chicago and the Midwest. Existing identifiers, file names, quotes and another org's established terms keep their spelling: don't rename `organisation` in code or reword a quote to Americanize it.
 
 ## Short and direct
 
