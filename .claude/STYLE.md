@@ -9,13 +9,17 @@ Apply *The Chicago Manual of Style* (18th edition) to all writing, editing, and 
 - **Technical counts:** test counts, run counts, PR numbers, line numbers, versions, ports, sizes, and measurements use numerals, per CMOS's alternative rule for technical and statistical material.
 - **Chat with me** stays terse (the "Short and direct" rule); spelling and punctuation still follow these standards.
 
+## Plain Language First
+
+CMOS settles mechanics, not tone. Write meat-and-potatoes clean language: short sentences, simple structure, common words. Skip fancy formal constructions (em dashes, stacked clauses, semicolon chains, rhetorical flourishes) even where CMOS allows them. When a CMOS option and a plainer form both work, pick the plainer one.
+
 ## 1. Grammar, Mechanics, and Punctuation
 
 - **Spelling:** standard American English (`en_US`), per *Merriam-Webster*.
 - **Serial (Oxford) comma:** always place a comma before the coordinating conjunction in a series of three or more items (`apples, oranges, and bananas`).
 - **Quotation marks:** double quotation marks for direct quotes; single quotation marks only for quotes within quotes. Periods and commas go inside closing quotation marks; colons and semicolons go outside. Code, commands, and literal strings go in backticks, not quotation marks.
 - **Dashes and hyphens:**
-  - Unspaced em dashes (`—`) for breaks in thought or parenthetical emphasis.
+  - No em dashes (`—`). They read as AI-written now. Use a period, comma, colon, or parentheses instead, or split the sentence.
   - Unspaced en dashes (`–`) for number and date ranges (`2020–2026`, `pp. 45–52`).
   - Hyphenate compound modifiers before a noun (`well-known author`), except after an `-ly` adverb (`widely read book`).
 - **Capitalization:** headline-style capitalization for titles of works, headings, and subheadings. Capitalize the first and last words, nouns, pronouns, verbs, adjectives, and adverbs; lowercase articles (`a`, `an`, `the`), coordinating conjunctions, and prepositions regardless of length, unless first or last.
