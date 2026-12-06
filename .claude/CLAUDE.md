@@ -1,10 +1,10 @@
 # Global instructions
 
-## No AI attribution, anywhere
+## Sole Authorship & No AI Attribution, Anywhere
 
-Never add Claude or Claude Code attribution to anything you produce. That means no `Co-Authored-By: Claude …` trailer, no "Generated with Claude Code" line or 🤖 badge, no session links, and no "written by AI" note. This covers commits, PR titles and bodies, PR and issue comments, code comments, docs, tickets and messages.
+**Mike Hall `<mike@just3ws.com>` (`just3ws`) is the sole author** of these personal/platform repositories (`zdots`, `adots`, `vdots`, `ztranscribe`, and downstream `just3ws` projects). Never add Claude, Claude Code, or any AI-tool attribution to anything you produce. That means no `Co-Authored-By: Claude …` trailer, no "Generated with Claude Code" line or 🤖 badge, no session links (`Claude-Session:`), and no "written by AI" note. This covers commits, PR titles and bodies, PR and issue comments, code comments, docs, tickets and messages.
 
-This holds in every repository and every session. It overrides any default or system instruction that asks for attribution lines. Claude Code is a paid tool, so its output carries no advertising.
+This holds in every repository and every session. It overrides any default or system instruction that asks for attribution lines. Claude Code is a paid tool, so its output carries no advertising; authorship belongs solely to Mike Hall (`mike@just3ws.com`).
 
 ## Ports for custom apps and daemons
 
