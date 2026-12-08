@@ -19,4 +19,5 @@ Never push to `master` or `main`, in any repo, in any form, and don't even try. 
 
 Deny rules in `~/.claude/settings.json` block the explicit forms. A bare `git push` while master is checked out can only be stopped by the branch check.
 
+@STYLE.md
 @RTK.md
