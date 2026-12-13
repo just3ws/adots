@@ -9,9 +9,8 @@ font-size = 18
 font-thicken = true
 adjust-cell-height = 10%
 
-# Theme: canonical Craftsmanship broadcast palette (obs/iterm2/the-sound-above.json)
-# Switch to 'craftsmanship-light' for daytime warm-paper presentations.
-theme = craftsmanship
+# Theme: Kanagawa Wave (dark) / Kanagawa Lotus (light), synced by zdots-theme-gen --sync.
+theme = dark:kanagawa-wave,light:kanagawa-lotus
 background-opacity = 1.0
 unfocused-split-opacity = 0.92
 
