@@ -68,7 +68,7 @@ This is guidance toward more humane text, not a rulebook. The rules above still 
 
 **A last read:** read it once as the person who'll get it. Could they say the main point back? Did an arrow, slash, or label stand in for a sentence? Does each decision say why?
 
-**Links:** every PR or ticket a person will read is a link, every mention, not only the first. Code, commands, data files, and commit messages stay plain. Text posted on GitHub can stay `#123`, since GitHub links it.
+**Links:** everything that can be linked is linked, every mention, not only the first. A PR, a ticket, or a commit is a link. In a PR body or a comment, so is code: existing code at its line on a pinned commit of the main branch (a branch name moves; a commit doesn't), the PR's own code at its head commit, and a library or test helper at its docs. Text posted on GitHub can stay `#123` and a bare commit hash, since GitHub links them; anywhere else, write the full link. After a rebase, recheck the commit links already posted, since the old hashes are gone. Commands and commit messages stay plain.
 
 **Commits.** The repo's own convention wins. Otherwise: a subject of about 50 characters, never past 72, in the imperative ("Add the check," not "Added"), with no period. It finishes "If applied, this commit will …" Then a blank line and a body wrapped at 72 that says what changed and why. The diff shows how. Never "Fix bug" or "WIP" alone. A subject that's hard to write may mean two changes. (Tim Pope, "A Note About Git Commit Messages," *tbaggery*, April 19, 2008, https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html; Chris Beams, "How to Write a Git Commit Message," August 31, 2014, https://cbea.ms/git-commit/.)
 
