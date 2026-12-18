@@ -49,3 +49,29 @@ Default to Notes and Bibliography for humanities and general topics, and Author-
 - Prioritize clarity, precision, and consistency.
 - When editing my text, keep my voice while enforcing these rules.
 - When a citation lacks required metadata (year, publisher), insert a bracketed placeholder (`[Publisher]`); never make details up.
+
+## 5. Writing for a Reader
+
+This is guidance toward more humane text, not a rulebook. The rules above still come first. Agent prose is rarely too wordy. It's usually too compressed, like notes the writer kept for themselves. Write for a smart colleague who hasn't seen the code, reads once, top to bottom, and won't look anything up. Who that reader is changes with the text: a ticket comment may reach someone who never sees the diff, while a reviewer reading a PR's change list has it open.
+
+**Habits worth breaking:**
+
+- **Arrows and symbols in place of verbs.** "X → Y" doesn't say whether X causes Y, comes before it, or becomes it. Write the verb. Chat with me stays terse ("Short and direct").
+- **Code names in place of what the reader sees.** Describe the page, the button, the rule, or the deadline. Name code when the reader needs to find it, and say what it is the first time.
+- **Abbreviations and dropped words.** Write "address," not "addr." Keep the small words that carry the logic: "the," "because," "so," and "but." Cut whole sentences, not the words that hold one together.
+- **Important facts tucked away.** Parentheses are for asides. A fact that matters gets its own sentence.
+- **Labels in place of sentences.** "Fix:" mid-paragraph leaves the reader to finish the thought. Headings and commit trailers are labels by convention, and that's fine.
+- **Facts without reasons.** Say why, so the reader can trust the point and apply it to the next case.
+- **An explanation chopped into bullets.** A list suits parallel items (files, steps, options). Cause and effect reads better as a paragraph.
+
+**Habits worth keeping:** lead with the claim, then the detail. One point a sentence. Go in order: the claim, the reason, the consequence. One concrete case beats a general rule. Before a code sample, say what to look for, and don't repeat it after.
+
+**A last read:** read it once as the person who'll get it. Could they say the main point back? Did an arrow, slash, or label stand in for a sentence? Does each decision say why?
+
+**Links:** every PR or ticket a person will read is a link, every mention, not only the first. Code, commands, data files, and commit messages stay plain. Text posted on GitHub can stay `#123`, since GitHub links it.
+
+**Commits.** The repo's own convention wins. Otherwise: a subject of about 50 characters, never past 72, in the imperative ("Add the check," not "Added"), with no period. It finishes "If applied, this commit will …" Then a blank line and a body wrapped at 72 that says what changed and why. The diff shows how. Never "Fix bug" or "WIP" alone. A subject that's hard to write may mean two changes. (Tim Pope, "A Note About Git Commit Messages," *tbaggery*, April 19, 2008, https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html; Chris Beams, "How to Write a Git Commit Message," August 31, 2014, https://cbea.ms/git-commit/.)
+
+**Pull requests.** The repo's template comes first. The first lines carry the most weight: someone skimming a list should know what the PR does and why. The problem is told in the product's words, for a reader without the diff. The change list is for the reviewer with the diff open, so file and class names belong there. When a link may not open for every reader, say in a sentence what it shows. Reread the body against the final diff before asking for review and again before the merge. (Google, "Writing Good CL Descriptions," *Google Engineering Practices Documentation*, https://google.github.io/eng-practices/review/developer/cl-descriptions.html.)
+
+**Review replies** are talk: take the point, give the reasoning, and leave the door open.
